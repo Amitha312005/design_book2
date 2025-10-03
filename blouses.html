@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rupa's Boutique | Blouses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://img.freepik.com/premium-vector/vintage-logo-tailor-sewing-template-illustration_1236506-110.jpg?semt=ais_hybrid&w=740&q=80" alt="Logo" width="100" height="100">
+      <div>
+        <h1>Rupa's Boutique</h1>
+        <p>Where Every Stitch Speaks Style ✨</p>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="blouses.html" class="active">Blouse Designs</a>
+      <a href="dresses.html">Dress Designs</a>
+      <a href="hands.html">Sleeves/Hands</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Blouse Designs</h2>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab-btn active" onclick="openTab('front')">Front Neck</button>
+      <button class="tab-btn" onclick="openTab('back')">Back Neck</button>
+    </div>
+
+    <!-- Front Neck -->
+    <div id="front" class="tab-content active">
+      <div class="gallery">
+        <div class="card"><img src="https://i.pinimg.com/474x/83/9c/31/839c316932f824f57e26605bd7151c63.jpg" onclick="openImage(0, 'blouseFront')"><h3>V-Neck</h3></div>
+        <div class="card"><img src="https://cdn.shopaccino.com/nakhrali/products/462-90670199466876_m.jpg?v=603" onclick="openImage(1, 'blouseFront')"><h3>V-Neck</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/564x/13/94/c4/1394c4c313938c09b3ee4148206f98bb.jpg" onclick="openImage(2, 'blouseFront')"><h3>Round Neck</h3></div>
+        <div class="card"><img src="https://cdn.shopify.com/s/files/1/0412/0002/5751/files/6_d36b10f2-a8b3-4941-82db-881b46573350_600x600.jpg?v=1698306041" onclick="openImage(3, 'blouseFront')"><h3>Boat Neck</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/736x/46/5f/2a/465f2ab071cb3db251792a470adc5230.jpg" onclick="openImage(4, 'blouseFront')"><h3>Boat Neck</h3></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-_ywTK8FdIl0jjBhrcCICxO2PkeOJYwfxkErudhvpNzu7Z7_d2MGWzaV_I5QpuW09f2c&usqp=CAU" onclick="openImage(5, 'blouseFront')"><h3>Boat Neck</h3></div>
+        <div class="card"><img src="https://assets.ajio.com/medias/sys_master/root/20240326/b6j2/6602a57305ac7d77bbda6476/-473Wx593H-467196410-navy-MODEL.jpg" onclick="openImage(6, 'blouseFront')"><h3>Boat Neck</h3></div>
+        <div class="card"><img src="https://www.k4fashion.com/wp-content/uploads/2019/09/theblousepost_61691864_1291204424336758_2227355645067026677_n.jpg" onclick="openImage(7, 'blouseFront')"><h3>Boat Neck</h3></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi-J3-fl6OWefWSgsAQjuRyG2RnjjLdasoAw&s" onclick="openImage(8, 'blouseFront')"><h3>Boat Neck</h3></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRCjFsAOHXYhfuzeEgsiID6JyfzeKhiF03dg&s" onclick="openImage(9, 'blouseFront')"><h3>Boat Neck</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/236x/30/7c/50/307c50044ded67fa2cfc1331bf8a3ed9.jpg" onclick="openImage(10, 'blouseFront')"><h3>Boat Neck</h3></div>
+      </div>
+    </div>
+
+    <!-- Back Neck -->
+    <div id="back" class="tab-content">
+      <div class="gallery">
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1cE53A8Imgga1pRFCVX8aR0HLJWWf5Zk_5w&s" onclick="openImage(0, 'blouseBack')"><h3>Dori Style</h3></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQonAUHu3FlWRbGO0BCr7zEMM4MCWYv0_kS6A&s" onclick="openImage(1, 'blouseBack')"><h3>Keyhole</h3></div>
+        <div class="card"><img src="https://designerblouse.co/blog/wp-content/uploads/2025/05/Double-Layered-U-Neck-Design.webp" onclick="openImage(2, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/236x/af/52/70/af527016d439c89065acaee0b339ac47.jpg" onclick="openImage(3, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/236x/d6/83/16/d68316750e92674be1c68b2317194d4f.jpg" onclick="openImage(4, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/736x/d8/94/50/d89450a72fd6d8aa0f231484ee9ff309.jpg" onclick="openImage(5, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/736x/31/e1/78/31e178f59070c3c303b4c05294c4bb2a.jpg" onclick="openImage(6, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/736x/64/59/db/6459dbc76b840786041e2ca313cbb0cd.jpg" onclick="openImage(7, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/736x/c0/61/41/c061412d7538d889084c9ddc8c6fe8d5.jpg" onclick="openImage(8, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://www.d3blouses.com/cdn/shop/products/DSC09537copy.jpg?v=1690717423&width=1946" onclick="openImage(9, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSekEuT73-YshEqhjKAD8bcpEwexI_VQw2lpQ&s" onclick="openImage(10, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/236x/38/8d/63/388d63d3f2154e57e49ad433957b9618.jpg" onclick="openImage(11, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/736x/ce/9e/f6/ce9ef670b41673d79817e80336101806.jpg" onclick="openImage(12, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/736x/fd/2a/0c/fd2a0c41550b120f161a3a5922f54cf7.jpg" onclick="openImage(13, 'blouseBack')"><h3>Deep U</h3></div>
+        <div class="card"><img src="https://i.pinimg.com/736x/e3/de/0e/e3de0e88041d0cb2bfa8449c0288087a.jpg" onclick="openImage(14, 'blouseBack')"><h3>Deep U</h3></div>
+        
+      </div>
+    </div>
+
+  </section>
+  <!-- Fullscreen Gallery Modal -->
+<div id="imgModal" class="img-modal">
+  <span class="close" onclick="closeImage()">&times;</span>
+  <span class="prev" onclick="changeImage(-1)">&#10094;</span>
+  <img class="modal-content" id="modalImg">
+  <span class="next" onclick="changeImage(1)">&#10095;</span>
+</div>
+
+  <footer>
+    Made with ❤️ by Amitha for Rupa
+  </footer>
+
+  <script src="design.js">
+  </script>
+</body>
+</html>
